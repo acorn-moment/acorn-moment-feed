@@ -1,8 +1,15 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-08T11:07:32Z",
+  "monitoringLastCheckedAt": "2026-12-09T11:50:40Z",
   "alerts": [
+    {
+      "id": "850122128663",
+      "fundName": "博时标普500ETF联接（QDII）",
+      "title": "博时标普500交易型开放式指数证券投资基金联接基金2026年境外主要市场节假日暂停申购、赎回等交易类业务公告",
+      "publishedAt": "2026-12-08T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=850122128663&TB=MFA"
+    },
     {
       "id": "cmb-purchase-270042-2026-12-04T01:20:12Z",
       "fundName": "广发纳斯达克100ETF联接（QDII）",
@@ -501,7 +508,8 @@
       ],
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
-      "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=016055"
+      "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=016055",
+      "lastMonitoredAnnouncementID": "850122125146"
     },
     {
       "index": "纳斯达克100",
@@ -599,7 +607,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=050025",
-      "lastMonitoredAnnouncementID": "831906823581"
+      "lastMonitoredAnnouncementID": "850122128663"
     },
     {
       "index": "标普500",
