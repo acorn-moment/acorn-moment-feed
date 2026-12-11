@@ -1,8 +1,29 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-10T14:43:40Z",
+  "monitoringLastCheckedAt": "2026-12-11T15:34:00Z",
   "alerts": [
+    {
+      "id": "cmb-purchase-160213-2026-12-11T15:34:00Z",
+      "fundName": "国泰纳斯达克100指数（QDII）",
+      "title": "招商银行公开页面申购支持状态发生变化，需重新核验",
+      "publishedAt": "2026-12-11T15:34:00Z",
+      "sourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=160213"
+    },
+    {
+      "id": "850311724569",
+      "fundName": "万家纳斯达克100指数发起式（QDII）",
+      "title": "关于万家纳斯达克100指数型发起式证券投资基金(QDII)调整大额申购(含定期定额投资)业务金额限制的公告",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=850311724569&TB=MFA"
+    },
+    {
+      "id": "850364205454",
+      "fundName": "国泰纳斯达克100指数（QDII）",
+      "title": "关于国泰纳斯达克100指数证券投资基金恢复申购及定期定额投资业务（限制大额）的公告",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=850364205454&TB=MFA"
+    },
     {
       "id": "850122128663",
       "fundName": "博时标普500ETF联接（QDII）",
@@ -332,7 +353,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-10-01T00:49:18Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=019441",
-      "lastMonitoredAnnouncementID": "845888947188"
+      "lastMonitoredAnnouncementID": "850311724569"
     },
     {
       "index": "标普500",
@@ -455,14 +476,14 @@
       "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=841568529888&TB=MFA",
       "channelScope": "基金公司直销限额待核验",
       "cmbStatus": "已在招商银行公开基金接口确认产品资料；招商银行实时申购状态与额度待核验",
-      "cmbPurchaseAvailableCodes": [],
-      "cmbPurchaseUnavailableCodes": [
+      "cmbPurchaseAvailableCodes": [
         "160213"
       ],
+      "cmbPurchaseUnavailableCodes": [],
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-10-01T00:49:18Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=160213",
-      "lastMonitoredAnnouncementID": "848690314325"
+      "lastMonitoredAnnouncementID": "850364205454"
     },
     {
       "index": "纳斯达克100",
