@@ -1,8 +1,15 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-11T15:34:00Z",
+  "monitoringLastCheckedAt": "2026-12-12T14:59:02Z",
   "alerts": [
+    {
+      "id": "850388305263",
+      "fundName": "国泰纳斯达克100指数（QDII）",
+      "title": "关于国泰纳斯达克100指数证券投资基金恢复申购及定期定额投资业务(限制大额)的公告",
+      "publishedAt": "2026-12-11T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=850388305263&TB=MFA"
+    },
     {
       "id": "cmb-purchase-160213-2026-12-11T15:34:00Z",
       "fundName": "国泰纳斯达克100指数（QDII）",
@@ -483,7 +490,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-10-01T00:49:18Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=160213",
-      "lastMonitoredAnnouncementID": "850364205454"
+      "lastMonitoredAnnouncementID": "850388305263"
     },
     {
       "index": "纳斯达克100",
