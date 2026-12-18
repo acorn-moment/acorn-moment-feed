@@ -1,8 +1,22 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-17T06:22:07Z",
+  "monitoringLastCheckedAt": "2026-12-18T05:44:41Z",
   "alerts": [
+    {
+      "id": "cmb-purchase-017641-2026-12-18T05:44:41Z",
+      "fundName": "摩根标普500指数（QDII）",
+      "title": "招商银行公开页面申购支持状态发生变化，需重新核验",
+      "publishedAt": "2026-12-18T05:44:41Z",
+      "sourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=017641"
+    },
+    {
+      "id": "850839021969",
+      "fundName": "摩根标普500指数（QDII）",
+      "title": "摩根基金管理（中国）有限公司关于旗下部分基金调整申购、定期定额投资及转换转入业务限制规则的公告",
+      "publishedAt": "2026-12-17T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=850839021969&TB=MFA"
+    },
     {
       "id": "850388305263",
       "fundName": "国泰纳斯达克100指数（QDII）",
@@ -581,14 +595,15 @@
       "channelScope": "基金公司直销限额待核验",
       "cmbStatus": "已在招商银行公开基金接口确认产品资料；招商银行实时申购状态与额度待核验",
       "cmbPurchaseAvailableCodes": [
-        "017641",
+        "017641"
+      ],
+      "cmbPurchaseUnavailableCodes": [
         "019305"
       ],
-      "cmbPurchaseUnavailableCodes": [],
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=017641",
-      "lastMonitoredAnnouncementID": "838223258325"
+      "lastMonitoredAnnouncementID": "850839021969"
     },
     {
       "index": "标普500",
