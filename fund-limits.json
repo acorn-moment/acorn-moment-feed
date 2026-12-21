@@ -1,8 +1,15 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-20T05:29:12Z",
+  "monitoringLastCheckedAt": "2026-12-21T06:01:31Z",
   "alerts": [
+    {
+      "id": "851111359253",
+      "fundName": "国泰标普500ETF发起联接（QDII）",
+      "title": "国泰基金关于旗下部分基金2026年12月24日至12月25日期间因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+      "publishedAt": "2026-12-20T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=851111359253&TB=MFA"
+    },
     {
       "id": "cmb-purchase-017641-2026-12-18T05:44:41Z",
       "fundName": "摩根标普500指数（QDII）",
@@ -504,7 +511,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-10-01T00:49:18Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=160213",
-      "lastMonitoredAnnouncementID": "850388305263"
+      "lastMonitoredAnnouncementID": "851111359253"
     },
     {
       "index": "纳斯达克100",
@@ -674,7 +681,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=017028",
-      "lastMonitoredAnnouncementID": "848690314325"
+      "lastMonitoredAnnouncementID": "851111359253"
     }
   ]
 }
