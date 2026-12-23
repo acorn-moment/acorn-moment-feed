@@ -1,8 +1,15 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-22T06:55:56Z",
+  "monitoringLastCheckedAt": "2026-12-23T06:23:44Z",
   "alerts": [
+    {
+      "id": "851282713191",
+      "fundName": "招商纳斯达克100ETF发起式联接（QDII）",
+      "title": "招商基金管理有限公司关于旗下部分基金2026年12月25日因港股通非交易日及境外主要投资市场节假日暂停申购、赎回、转换、定期定额投资业务的公告",
+      "publishedAt": "2026-12-22T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=851282713191&TB=MFA"
+    },
     {
       "id": "851201536431",
       "fundName": "易方达纳斯达克100ETF联接（QDII-LOF）",
@@ -323,7 +330,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-22T00:32:23Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=019547",
-      "lastMonitoredAnnouncementID": "848775449852"
+      "lastMonitoredAnnouncementID": "851282713191"
     },
     {
       "index": "纳斯达克100",
