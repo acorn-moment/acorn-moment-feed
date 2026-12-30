@@ -1,8 +1,15 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-29T07:32:51Z",
+  "monitoringLastCheckedAt": "2026-12-30T06:58:58Z",
   "alerts": [
+    {
+      "id": "851936550293",
+      "fundName": "建信纳斯达克100指数（QDII）",
+      "title": "关于建信纳斯达克100指数型证券投资基金（QDII）2027年因境外主要交易市场休市暂停申购、赎回等业务的公告",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=851936550293&TB=MFA"
+    },
     {
       "id": "cmb-purchase-019441-2026-12-26T06:26:49Z",
       "fundName": "万家纳斯达克100指数发起式（QDII）",
@@ -683,7 +690,7 @@
       ],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=539001",
-      "lastMonitoredAnnouncementID": "840445424430"
+      "lastMonitoredAnnouncementID": "851936550293"
     },
     {
       "index": "标普500",
