@@ -1,8 +1,22 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-10-01T00:49:18Z",
-  "monitoringLastCheckedAt": "2026-12-30T06:58:58Z",
+  "monitoringLastCheckedAt": "2026-12-31T07:03:03Z",
   "alerts": [
+    {
+      "id": "852024312962",
+      "fundName": "大成标普500等权重指数（QDII）",
+      "title": "关于大成标普500等权重指数证券投资基金调整大额申购(含定期定额申购)的公告",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=852024312962&TB=MFA"
+    },
+    {
+      "id": "852030062613",
+      "fundName": "广发纳斯达克100ETF联接（QDII）",
+      "title": "关于广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)2027年境外主要交易市场节假日暂停申购赎回等业务的公告",
+      "publishedAt": "2026-12-30T16:00:00Z",
+      "sourceURL": "https://fund.cmbchina.com/FundPages/FundNews/JYNewsDetail.aspx?ID=852030062613&TB=MFA"
+    },
     {
       "id": "851936550293",
       "fundName": "建信纳斯达克100指数（QDII）",
@@ -516,7 +530,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=096001",
-      "lastMonitoredAnnouncementID": "845370408932"
+      "lastMonitoredAnnouncementID": "852024312962"
     },
     {
       "index": "纳斯达克100",
@@ -540,7 +554,7 @@
       "cmbPurchaseUnknownCodes": [],
       "cmbVerifiedAt": "2026-09-19T00:00:00Z",
       "cmbSourceURL": "https://fund.cmbchina.com/OpenFundDetail?Channel=Summary&FundID=270042",
-      "lastMonitoredAnnouncementID": "849689153024"
+      "lastMonitoredAnnouncementID": "852030062613"
     },
     {
       "index": "纳斯达克100",
